@@ -93,7 +93,11 @@ The available groups are:
 - **Testing** (``test``): Frameworks and utilities for running tests.
 - **Documentation** (``docs``): Packages required to build the project documentation.
 - **Simulation-specific loaders**: Additional libraries required for loading certain simulation data:
-  - ``bluetides``: For working with Bluetides simulation files. 
+  - ``mpgadget``: For working with any MP-Gadget simulation files (ASTRID, ACORN, AMBRA, BlueTides).
+  - ``acorn``: For working with ACORN simulation files.
+  - ``ambra``: For working with AMBRA simulation files.
+  - ``astrid``: For working with ASTRID simulation files.
+  - ``bluetides``: For working with Bluetides simulation files.
   - ``eagle``: For working with Eagle simulation files.
 
 For example, to install with development dependencies, run:

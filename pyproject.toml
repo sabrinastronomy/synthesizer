@@ -139,6 +139,18 @@ em-networks = [
 ]
 
 # Simulation specifc loader dependancies
+mpgadget = [
+    "bigfile",
+]
+acorn = [
+    "bigfile",
+]
+ambra = [
+    "bigfile",
+]
+astrid = [
+    "bigfile",
+]
 bluetides = [
     "bigfile",
 ]
